@@ -37,7 +37,7 @@ payBtn.addEventListener("click", async () => {
   localStorage.setItem("order", JSON.stringify({ name, bread, quantity, total }));
 
   // Call your backend API (Render) to create Stripe session
-  const res = await fetch("https://YOUR_BACKEND_URL/create-checkout-session", {
+  const res = await fetch("https://anahit-orders-backend.onrender.com", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ name, bread, quantity })
