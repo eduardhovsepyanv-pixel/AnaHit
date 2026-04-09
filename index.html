@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AnaHit Bread Orders</title>
+  <style>
+    body { font-family: Arial; max-width: 500px; margin: auto; padding: 20px; }
+    input, button { width: 100%; padding: 10px; margin: 8px 0; }
+    .card { border: 1px solid #ddd; padding: 15px; border-radius: 10px; }
+    .total { font-size: 20px; font-weight: bold; }
+  </style>
+  <script src="https://js.stripe.com/v3/"></script>
+</head>
+<body>
+
+<h2>🥖 AnaHit Bread Orders</h2>
+
+<div class="card">
+  <input id="name" placeholder="Customer Name">
+  <input id="bread" placeholder="Bread Type (Lavash, Baguette...)">
+  <input id="quantity" type="number" placeholder="Quantity">
+
+  <p class="total">Total: $<span id="total">0</span></p>
+  <button id="payBtn">💳 Pay Now</button>
+</div>
+
+<h3>📦 Last Order</h3>
+<div id="lastOrder"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
